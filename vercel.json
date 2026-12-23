@@ -38,35 +38,35 @@
   "rewrites": [
     {
       "source": "/sportzino-review",
-      "destination": "/sportzino-review"
+      "destination": "/sportzino-review.html"
     },
     {
       "source": "/fortunewins-review",
-      "destination": "/fortunewins-review"
+      "destination": "/fortunewins-review.html"
     },
     {
       "source": "/zula-review",
-      "destination": "/zula-review"
+      "destination": "/zula-review.html"
     },
     {
       "source": "/winbonanza-review",
-      "destination": "/winbonanza-review"
+      "destination": "/winbonanza-review.html"
     },
     {
       "source": "/luckparty-review",
-      "destination": "/luckparty-review"
+      "destination": "/luckparty-review.html"
     },
     {
       "source": "/americanluck-review",
-      "destination": "/americanluck-review"
+      "destination": "/americanluck-review.html"
     },
     {
       "source": "/compliance",
-      "destination": "/compliance"
+      "destination": "/compliance.html"
     },
     {
       "source": "/admin",
-      "destination": "/admin"
+      "destination": "/admin.html"
     }
   ],
   "headers": [
